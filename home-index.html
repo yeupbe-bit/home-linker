@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000b10"><title>Static Garage</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-content:center;padding:24px 18px;background:#000b10;color:#fff;font-family:Outfit,system-ui,sans-serif}
+main{width:min(680px,calc(100vw - 36px))}
+h1{font-family:Outfit,system-ui,sans-serif;font-weight:700;letter-spacing:.04em;color:#36D794;font-size:clamp(2rem,9vw,3.6rem);margin:0 0 8px;line-height:1.1}
+p{margin:0;color:#8fa5b5;line-height:1.5}
+.go{display:block;margin-top:16px;padding:26px 22px;background:#16222d;border-left:8px solid #36D794;border-radius:4px;text-decoration:none;color:#fff}
+.go:hover{background:#1f2f3e}
+.go:focus-visible{outline:2px solid #61FDA9;outline-offset:3px}
+.go strong{display:block;font-size:1.5rem;margin-bottom:6px}
+h1+p{margin-bottom:28px}
+.all{display:block;margin-top:28px;color:#36D794;font-weight:600;text-decoration:none}
+.all:focus-visible{outline:2px solid #61FDA9}
+.go{position:relative;overflow:hidden;min-height:128px}
+.go>strong,.go>p{position:relative;z-index:1;max-width:58%;text-shadow:0 1px 6px #000}
+.go::after{content:"";position:absolute;top:0;bottom:0;right:0;width:60%;background:var(--shot) center/cover no-repeat;-webkit-mask-image:linear-gradient(to right,transparent,#000 75%);mask-image:linear-gradient(to right,transparent,#000 75%)}
+</style></head><body><main>
+<h1>STATIC GARAGE</h1>
+<p>Your Static Shift Racing tools.</p>
+<a class="go" href="https://yeupbe-bit.github.io/color-picker-ssr/" style="--shot:url(paint-preview.jpg)"><strong>Paint Studio</strong><p>Mix a color and copy its code.</p></a>
+<a class="go" href="https://yeupbe-bit.github.io/market-building-links/" style="--shot:url(hub-preview.jpg)"><strong>Build Hub</strong><p>Save and open your build links.</p></a>
+<a class="all" href="https://github.com/yeupbe-bit">My GitHub profile</a>
+</main></body></html>
